@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  margin: 0;
+  background-color: #f7f1eb; /* 🌾 warna beige lembut menyeluruh */
+  font-family: "Poppins", sans-serif;
+  color: #4a3f35;
+}
+
+/* Wrapper utama cart */
+.cartitems {
+  max-width: 1200px;
+  margin: 100px auto;
+  background-color: #fffdfb; /* putih lembut biar teks tetap kontras */
+  border-radius: 16px;
+  padding: 60px 80px; /* lebih luas supaya tidak mepet */
+  box-shadow: 0 8px 30px rgba(160, 120, 90, 0.08);
+}
+
+/* Garis pemisah lembut */
+.cartitems hr {
+  height: 1.5px;
+  background: #efe5dc;
+  border: 0;
+  margin: 20px 0;
+}
+
+/* Header kolom */
+.cartitems-format-main {
+  display: grid;
+  grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 0.5fr;
+  align-items: center;
+  gap: 60px;
+  padding: 20px 0;
+  color: #5a4a42;
+  font-size: 17px;
+  font-weight: 600;
+  border-bottom: 2px solid #f3e8df;
+}
+
+/* Item produk */
+.cartitems-format {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.carticon-product-icon {
+  height: 70px;
+  border-radius: 10px;
+  border: 1px solid #f0e7e2;
+  box-shadow: 0 3px 10px rgba(204, 180, 160, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.carticon-product-icon:hover {
+  transform: scale(1.05);
+}
+
+/* Tombol hapus */
+.cartitems-remove-icon {
+  width: 16px;
+  margin: 0 25px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.cartitems-remove-icon:hover {
+  opacity: 1;
+  transform: rotate(90deg);
+}
+
+/* Jumlah barang */
+.cartitems-quantity {
+  width: 60px;
+  height: 42px;
+  border: 1.8px solid #e3d1c3;
+  background: #fffdfb;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 15px;
+  color: #4a3f35;
+  box-shadow: inset 0 1px 3px rgba(150, 130, 110, 0.08);
+}
+
+/* Bagian bawah (total & promo) */
+.cartitems-down {
+  display: flex;
+  justify-content: space-between;
+  margin: 80px 0;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Total cart */
+.cartitems-total {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: 180px;
+  gap: 20px;
+}
+
+.cartitems-total h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #3e342e;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.cartitems-total-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  color: #5b4e45;
+  font-size: 16px;
+  border-bottom: 1px solid #f0e7e2;
+}
+
+/* Tombol checkout */
+.cartitems-total button {
+  width: 260px;
+  height: 56px;
+  outline: none;
+  border: none;
+  background: linear-gradient(135deg, #d5b39b, #c9a183);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(190, 150, 120, 0.3);
+}
+
+.cartitems-total button:hover {
+  background: linear-gradient(135deg, #c9a183, #b68d72);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(160, 120, 90, 0.35);
+}
+
+/* Promo code box */
+.cartitems-promocode {
+  flex: 1;
+  background: #fdf9f6;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(210, 190, 170, 0.15);
+  max-width: 360px;
+}
+
+.cartitems-promocode p {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: #5b4e45;
+}
+
+.cartitems-promobox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cartitems-promobox input {
+  width: 200px;
+  height: 42px;
+  border: 1px solid #d9c4b5;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+  color: #4a3f35;
+  transition: 0.2s ease;
+}
+
+.cartitems-promobox input:focus {
+  border-color: #c69f85;
+  box-shadow: 0 0 0 3px rgba(198,159,133,0.2);
+}
+
+.cartitems-promobox button {
+  width: 90px;
+  height: 42px;
+  border: none;
+  background: #c69f85;
+  color: white;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(190,150,120,0.25);
+}
+
+.cartitems-promobox button:hover {
+  background: #b18b73;
+  transform: translateY(-2px);
+}
+
+/* Responsif */
+@media (max-width: 900px) {
+  .cartitems {
+    margin: 40px 10px;
+    padding: 40px 25px;
+  }
+
+  .cartitems-format-main {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    font-size: 14px;
+  }
+
+  .cartitems-down {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .cartitems-total {
+    margin-right: 0;
+  }
+
+  .cartitems-total button {
+    width: 100%;
+  }
+
+  .cartitems-promocode {
+    max-width: 100%;
+  }
+}

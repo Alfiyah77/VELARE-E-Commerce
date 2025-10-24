@@ -1,0 +1,115 @@
+.newsletter {
+  width: 65%;
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  padding: 0 140px;
+  margin-bottom: 150px;
+  background: linear-gradient(180deg, #c7a164 0%, #f2e9da 70%);
+  gap: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(59, 42, 26, 0.1);
+}
+
+.newsletter h1 {
+  color: #3b2a1a;
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+}
+
+.newsletter p {
+  color: #5b4b3a;
+  font-size: 18px;
+  text-align: center;
+  margin-top: -10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.newsletter div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  width: 720px;
+  height: 70px;
+  border-radius: 80px;
+  border: 1px solid #e3d4b3;
+  box-shadow: 0 4px 15px rgba(59, 42, 26, 0.05);
+  overflow: hidden;
+}
+
+.newsletter input {
+  flex: 1;
+  margin-left: 30px;
+  border: none;
+  outline: none;
+  color: #3b2a1a;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  background: transparent;
+}
+
+.newsletter div button {
+  width: 210px;
+  height: 70px;
+  border: none;
+  border-radius: 80px;
+  background: linear-gradient(90deg, #3b2a1a 0%, #6d523b 100%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter div button:hover {
+  background: linear-gradient(90deg, #6d523b 0%, #3b2a1a 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(59, 42, 26, 0.2);
+}
+
+/* Responsif */
+@media (max-width: 1024px) {
+  .newsletter {
+    width: 80%;
+    padding: 0 60px;
+  }
+
+  .newsletter div {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .newsletter {
+    width: 90%;
+    padding: 0 20px;
+    height: auto;
+  }
+
+  .newsletter div {
+    flex-direction: column;
+    height: auto;
+    border-radius: 20px;
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .newsletter input {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+  .newsletter div button {
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+  }
+}

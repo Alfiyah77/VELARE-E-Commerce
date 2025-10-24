@@ -1,0 +1,113 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 35px; /* lebih rapat */
+  margin-top: 40px; /* jarak dari newsletter ke footer */
+  padding: 40px 0 20px 0; /* kurangi padding bawah */
+  background-color: #fff;
+  box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Logo footer */
+.footer-logo img {
+  width: 120px; /* perkecil logo agar proporsional */
+  height: auto;
+  object-fit: contain;
+}
+
+/* Link di tengah */
+.footer-links {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+  color: #3b2a1a;
+  font-size: 18px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.footer-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #b48a3c; /* gold tone */
+}
+
+/* Ikon sosial */
+.footer-social-icon {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-icon-container {
+  padding: 10px;
+  border-radius: 50%;
+  background: #fbfbfb;
+  border: 1px solid #e3e3e3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.35s ease;
+}
+
+.footer-icon-container img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+/* Efek hover semua ikon sama rata */
+.footer-icon-container:hover {
+  transform: translateY(-4px) scale(1.05);
+  border-color: transparent;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.footer-icon-container:hover img {
+  filter: brightness(0) invert(1);
+}
+
+/* 🎨 Hover individual sesuai platform */
+.footer-icon-container:nth-child(1):hover {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  box-shadow: 0 0 12px rgba(220, 39, 67, 0.4);
+}
+
+.footer-icon-container:nth-child(2):hover {
+  background: #E60023; /* Pinterest */
+  border-color: #E60023;
+  box-shadow: 0 0 12px rgba(230, 0, 35, 0.4);
+}
+
+.footer-icon-container:nth-child(3):hover {
+  background: #25D366; /* WhatsApp */
+  border-color: #25D366;
+  box-shadow: 0 0 12px rgba(37, 211, 102, 0.4);
+}
+
+/* Copyright */
+.footer-copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  margin-top: 10px;
+  color: #3b2a1a;
+  font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-copyright hr {
+  width: 85%;
+  border: none;
+  height: 1.5px;
+  border-radius: 10px;
+  background: #d8c3a5;
+  opacity: 0.6;
+}

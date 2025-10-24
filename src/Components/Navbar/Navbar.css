@@ -1,0 +1,140 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 80px; /* tambah sedikit padding atas-bawah + kiri-kanan */
+  height: 75px; /* sedikit lebih tinggi untuk memberi ruang logo */
+  box-shadow: 0 1px 3px -2px rgba(0,0,0,0.15);
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 115px;
+  height: auto;
+  object-fit: contain;
+  margin-top: 3px; /* memberi sedikit ruang dari bawah */
+}
+.buy-now {
+  font-size: 30px;
+  font-style: italic;
+  color: #b49b6d;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+  text-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+.buy-now:hover {
+  color: #9c8758;
+  transform: scale(1.11);
+}
+
+.bow-icon {
+  width: 40px;
+  height: auto;
+  object-fit: contain;
+  transform: translateY(1px);
+  animation: gentleSwing 4s ease-in-out infinite;
+}
+@keyframes swingSideToSide {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(8deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-8deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.bow-swing {
+  display: inline-block;
+  transform-origin: top center;
+  animation: swingSideToSide 3s ease-in-out infinite;
+  width: 40px; /* ubah ukuran di sini juga */
+  height: auto;
+}
+
+.nav-subtitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 12px;
+  color: #8a7a5c;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 40px;
+  color: #4a4a4a;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.nav-menu li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav-menu li:hover {
+  color: #b38b59;
+  transform: scale(1.15)
+}
+
+.nav-menu hr {
+  border: none;
+  width: 80%;
+  height: 2px;
+  border-radius: 10px;
+  background: #b38b59;
+}
+
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-login-cart button {
+  width: 120px;
+  height: 40px;
+  outline: none;
+  border: 1px solid #a58a5f;
+  border-radius: 50px;
+  color: #6b5737;
+  font-size: 16px;
+  font-weight: 500;
+  background: #fffaf3;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-login-cart button:hover {
+  background: #f3e3c1;
+}
+
+.nav-cart-count {
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -30px;
+  margin-left: -40px;
+  border-radius: 50%;
+  font-size: 12px;
+  background: #d93b3b;
+  color: white;
+}

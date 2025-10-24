@@ -1,0 +1,99 @@
+.offers {
+  width: 80%;
+  height: 60vh;
+  margin: 80px auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-image: url('../Assets/background2.jpg');
+  background-size: contain;
+  background-position: 100% center;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  padding: 0 100px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+/* Bagian teks kiri */
+.offers-content {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(8px);
+  padding: 30px 50px;
+  border-radius: 16px;
+  max-width: 450px;
+}
+
+.offers h1 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #4b2e15;
+  margin-bottom: 10px;
+  font-family: 'Playfair Display', serif;
+}
+
+.offers h2 {
+  font-size: 35px;
+  font-weight: 500;
+  color: #6a4a2f;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.offers p {
+  font-size: 30px;
+  color: #4b2e15;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+.offers-content button {
+  background-color: #b99664;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.offers-content button:hover {
+  background-color: #a77f4a;
+  transform: translateY(-2px);
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 900px) {
+  .offers {
+    width: 90%;
+    padding: 40px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .offers-content {
+    padding: 25px 30px;
+  }
+
+  .offers-content h1 {
+    font-size: 35px;
+  }
+
+  .offers-content h2 {
+    font-size: 28px;
+  }
+}
+.offers-left button{
+    width: 200px;
+    height: 45px;
+    border-radius: 35px;
+    background: #ff4141;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 30px;
+    cursor: pointer;
+}
